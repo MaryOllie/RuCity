@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RuCity — Coming soon to Steam</title>
+<meta name="description" content="RuCity is a racing game by Arudem with four playable characters, each with a distinct playstyle. Wishlist it on Steam.">
+<meta name="theme-color" content="#0B0B0B">
+<meta property="og:title" content="RuCity — Coming soon to Steam">
+<meta property="og:description" content="A racing game by Arudem. Four characters. Four playstyles. The best racer still wins.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/scenes/scene-1.jpg">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/bungee-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/space-grotesk-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add("js");</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+<div class="wrap">
+<a class="brand" href="#top" aria-label="RuCity home"><img src="assets/img/logo-coloured.png" width="1200" height="596" alt="RuCity"></a>
+<nav class="navlinks" aria-label="Main">
+<a href="#about">About</a>
+<a href="#story">Story</a>
+<a href="#characters">Characters</a>
+<a href="#trailer">Trailer</a>
+<a href="#media">Media</a>
+</nav>
+<div class="header-cta">
+<a href="#play" class="btn btn--yellow btn--sm navplay">Wishlist</a>
+<button type="button" class="menubtn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav"><span></span><span></span><span></span></button>
+</div>
+</div>
+<!-- ============ MOBILE NAV ============ -->
+<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile" hidden>
+<a href="#about">About</a>
+<a href="#story">Story</a>
+<a href="#characters">Characters</a>
+<a href="#trailer">Trailer</a>
+<a href="#media">Media</a>
+<a href="#play">Wishlist</a>
+</nav>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section id="top" class="hero" aria-label="Hero">
+<img class="hero-bg" data-parallax="0.289" src="assets/img/scenes/scene-1.jpg" alt="" aria-hidden="true">
+<div class="hero-shade"></div>
+<div class="hero-mid" data-parallax="0.189"></div>
+<div class="hero-ground" data-parallax="0.1"></div>
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:330px;left:-70px;top:90px;transform:rotate(20deg)">
+<img class="sp" src="assets/img/Paint Splatter/Yellow Splatter.png" alt="" aria-hidden="true" style="width:250px;right:-50px;top:50px;transform:rotate(-30deg)">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:210px;left:31%;top:430px;transform:rotate(70deg)">
+<img class="sp" src="assets/img/Paint Splatter/Yellow Splatter.png" alt="" aria-hidden="true" style="width:270px;right:17%;top:520px;transform:rotate(140deg)">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:190px;left:5%;bottom:50px;transform:rotate(250deg)">
+<div class="wrap hero-copy">
+<h1 class="sr-only">RuCity</h1>
+<img class="hero-logo" src="assets/img/logo-coloured.png" width="1200" height="596" alt="RuCity by Arudem">
+<p class="hero-tagline">[Tagline — one punchy line that sells RuCity]</p>
+<div class="hero-actions">
+<a href="#play" class="btn btn--yellow">Wishlist on Steam</a>
+<a href="#trailer" class="btn btn--magenta-outline"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z" fill="#FF2E93"/></svg>Watch trailer</a>
+</div>
+</div>
+<!-- ============ CHARACTERS ============ -->
+<div class="crew">
+<div class="fl d1" style="width:300px"><img src="assets/img/characters/wink.png" width="847" height="1200" alt="Wink"></div>
+<div class="fl d2" style="width:400px"><img src="assets/img/characters/hand.png" width="1013" height="1200" alt="Hand"></div>
+<div class="fr d3" style="width:255px"><img src="assets/img/characters/pop.png" width="784" height="1200" alt="Pop"></div>
+<div class="fr d4" style="width:232px"><img src="assets/img/characters/ghost.png" width="593" height="1200" alt="Ghost"></div>
+</div>
+<div class="hero-bar"></div>
+</section>
+
+<!-- ============ IN-GAME SCENES ============ -->
+<section id="scenes" class="section scenes" aria-label="In-game scenes">
+<img class="sp" src="assets/img/Paint Splatter/Yellow Splatter.png" alt="" aria-hidden="true" style="width:300px;right:-90px;top:-40px;transform:rotate(200deg)">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:220px;left:-70px;bottom:20px;transform:rotate(15deg)">
+<div class="wrap stack" style="gap:28px">
+<div class="scenes-top">
+<div class="stack" style="gap:12px">
+<span class="kicker">In-game scenes</span>
+<h2 class="disp h2" style="color:var(--yellow)">Explore RuCity</h2>
+</div>
+<p class="lead" style="font-size:17px;max-width:420px">[One line inviting players to explore the city]</p>
+</div>
+<div class="scene-viewer rv rv-u" id="scene-viewer">
+<div class="scene-stage ph" id="scene-stage" aria-live="polite"></div>
+<button type="button" class="scene-btn scene-btn--prev" id="scene-prev" aria-label="Previous scene"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+<button type="button" class="scene-btn scene-btn--next" id="scene-next" aria-label="Next scene"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0B0B0B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+<span class="scene-count" id="scene-count">1 / 6</span>
+</div>
+<!-- ============ SCENE THUMBNAILS ============ -->
+<div class="six" id="scene-thumbs">
+    <button type="button" class="thumb ph" aria-label="Show scene 1" aria-current="true"><img src="assets/img/scenes/scene-1.jpg" alt="" loading="lazy"></button>
+    <button type="button" class="thumb ph" aria-label="Show scene 2" aria-current="false"><img src="assets/img/scenes/scene-2.jpg" alt="" loading="lazy"></button>
+    <button type="button" class="thumb ph" aria-label="Show scene 3" aria-current="false"><img src="assets/img/scenes/scene-3.jpg" alt="" loading="lazy"></button>
+    <button type="button" class="thumb ph" aria-label="Show scene 4" aria-current="false"><img src="assets/img/scenes/scene-4.jpg" alt="" loading="lazy"></button>
+    <button type="button" class="thumb ph" aria-label="Show scene 5" aria-current="false"><img src="assets/img/scenes/scene-5.jpg" alt="" loading="lazy"></button>
+    <button type="button" class="thumb ph" aria-label="Show scene 6" aria-current="false"><img src="assets/img/scenes/scene-6.jpg" alt="" loading="lazy"></button>
+</div>
+</div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section about" aria-label="About the game">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:340px;left:-110px;bottom:-60px;transform:rotate(100deg)">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:260px;right:-70px;top:-60px;transform:rotate(40deg)">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:180px;right:30%;bottom:-70px;transform:rotate(300deg)">
+<div class="wrap two">
+<div class="stack" style="gap:18px">
+<span class="kicker">About the game</span>
+<h2 class="disp h2">What is RuCity?</h2>
+<p style="margin:0;font-size:18px;line-height:1.6">[2–3 sentence summary: what RuCity is, where it is set, and what players do]</p>
+<dl class="about-facts">
+<div><dt>Genre</dt><dd>Arcade Racing</dd></div>
+<div><dt>Platform</dt><dd>Steam · Coming soon</dd></div>
+<div><dt>Engine</dt><dd>Unreal Engine 5.8</dd></div>
+<div><dt>Developer</dt><dd>ARUDEM</dd></div>
+<div><dt>Release</dt><dd>2028</dd></div>
+</dl>
+</div>
+<div class="features">
+<div class="feature rv rv-u"><span class="num" style="background:var(--yellow)">01</span><h3>[Feature 1]</h3><p>[One line on what makes it fun]</p></div>
+<div class="feature rv rv-u"><span class="num" style="background:var(--magenta)">02</span><h3>[Feature 2]</h3><p>[One line on what makes it fun]</p></div>
+<div class="feature rv rv-u"><span class="num" style="background:var(--yellow)">03</span><h3>[Feature 3]</h3><p>[One line on what makes it fun]</p></div>
+<div class="feature rv rv-u"><span class="num" style="background:var(--magenta)">04</span><h3>[Feature 4]</h3><p>[One line on what makes it fun]</p></div>
+</div>
+</div>
+</section>
+
+<!-- ============ LORE ============ -->
+<section id="story" class="section story" aria-label="Lore and backstory">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:300px;right:-100px;top:12%;transform:rotate(330deg)">
+<img class="sp" src="assets/img/Paint Splatter/Yellow Splatter.png" alt="" aria-hidden="true" style="width:260px;left:-90px;top:48%;transform:rotate(60deg)">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:220px;right:-50px;bottom:8%;transform:rotate(190deg)">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:160px;left:8%;top:-40px;transform:rotate(120deg)">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker">The lore</span>
+<h2 class="disp h2" style="color:var(--yellow)">The Story of RuCity</h2>
+<p class="lead" style="max-width:560px">[Opening line of the backstory — sets the hook]</p>
+</div>
+<!-- ============ STORY ============ -->
+<article class="chapter">
+<div class="ph rv rv-l" style="border-color:var(--yellow);color:var(--yellow)">Lore illustration · Chapter I</div>
+<div class="chapter-body rv rv-u"><span class="disp num" style="color:var(--yellow)">Chapter I</span><h3>[Chapter title]</h3><p>[3–4 line story excerpt — how RuCity began and who lives there]</p></div>
+</article>
+<article class="chapter rev">
+<div class="ph rv rv-r" style="border-color:var(--magenta);color:var(--magenta)">Lore illustration · Chapter II</div>
+<div class="chapter-body rv rv-u"><span class="disp num" style="color:var(--magenta)">Chapter II</span><h3>[Chapter title]</h3><p>[3–4 line story excerpt — the conflict or turning point]</p></div>
+</article>
+<article class="chapter">
+<div class="ph rv rv-l" style="border-color:var(--yellow);color:var(--yellow)">Lore illustration · Chapter III</div>
+<div class="chapter-body rv rv-u"><span class="disp num" style="color:var(--yellow)">Chapter III</span><h3>[Chapter title]</h3><p>[3–4 line story excerpt — where the player comes in]</p></div>
+</article>
+<div style="display:flex;justify-content:center">
+<a href="#story" class="btn btn--yellow-outline">Read the full story</a>
+</div>
+</div>
+</section>
+
+<!-- ============ CHARACTERS ============ -->
+<section id="characters" class="section characters" aria-label="Character sheets">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:280px;left:-100px;top:-60px;transform:rotate(20deg)">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:260px;right:-90px;bottom:6%;transform:rotate(160deg)">
+<img class="sp" src="assets/img/Paint Splatter/Yellow Splatter.png" alt="" aria-hidden="true" style="width:200px;left:-60px;bottom:10%;transform:rotate(280deg)">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker">Character system</span>
+<h2 class="disp h2" style="color:var(--yellow)">Meet the Characters</h2>
+<p class="intro">RuCity launches with four playable characters, each representing a distinct playstyle: Speed, Control, Evasion, and Disruption. Every character determines a unique vehicle class and signature ability, creating meaningful strategic choices without replacing player skill. Character abilities enhance the racing experience rather than define it; the best racer still wins.</p>
+</div>
+<!-- ============ CHARACTER CHOICES ============ -->
+<div role="tablist" aria-label="Choose a character" class="four">
+<button type="button" role="tab" id="tab-wink" aria-controls="panel-wink" aria-selected="true" tabindex="0" class="char-tab rv rv-l" data-accent="yellow"><span class="av av-wink" aria-hidden="true"></span><span class="nm"><b>Wink</b><small>Speed</small></span></button>
+<button type="button" role="tab" id="tab-hand" aria-controls="panel-hand" aria-selected="false" tabindex="-1" class="char-tab rv rv-l" data-accent="magenta"><span class="av av-hand" aria-hidden="true"></span><span class="nm"><b>Hand</b><small>Control</small></span></button>
+<button type="button" role="tab" id="tab-pop" aria-controls="panel-pop" aria-selected="false" tabindex="-1" class="char-tab rv rv-r" data-accent="yellow"><span class="av av-pop" aria-hidden="true"></span><span class="nm"><b>Pop</b><small>Disruption</small></span></button>
+<button type="button" role="tab" id="tab-ghost" aria-controls="panel-ghost" aria-selected="false" tabindex="-1" class="char-tab rv rv-r" data-accent="magenta"><span class="av av-ghost" aria-hidden="true"></span><span class="nm"><b>Ghost</b><small>Evasion</small></span></button>
+</div>
+<!-- ============ WINK PANEL ============ -->
+<div role="tabpanel" id="panel-wink" aria-labelledby="tab-wink" class="char-panel two" data-accent="yellow">
+<div class="char-art">
+<div class="frame"><img src="assets/img/characters/wink.png" width="847" height="1200" alt="Wink, the Speed racer — full-body art" loading="lazy"></div>
+<div class="alts">
+<div class="ph">Alt pose 1</div>
+<div class="ph">Alt pose 2</div>
+<div class="ph">Concept art</div>
+</div>
+</div>
+<div class="char-info">
+<div class="char-nav">
+<span class="count">Character 1 of 4</span>
+<div style="display:flex;gap:8px">
+<button type="button" class="round-btn" data-char-step="-1" aria-label="Previous character"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+<button type="button" class="round-btn" data-char-step="1" aria-label="Next character"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+</div>
+</div>
+<!-- ============ WINK ============ -->
+<h3 class="disp char-name">Wink</h3>
+<div class="pills"><span class="pill pill--role">Speed</span><span class="pill pill--vehicle">[Vehicle class]</span></div>
+<p class="char-bio">The face of the RuCity universe, Wink is designed for players who thrive on precision and risk. With the highest top speed and acceleration, Wink rewards aggressive driving.</p>
+<div class="ability">
+<span class="kicker">Signature ability</span>
+<div class="ability-top"><span class="ph">Icon</span><span class="disp">Rush</span></div>
+<p>Near-miss moments charge a speed burst, encouraging players to weave through hazards and opponents to build momentum.</p>
+</div>
+<div class="playstyle">
+<span class="kicker">Playstyle</span>
+<div class="pills"><span class="pill pill--play">High risk.</span><span class="pill pill--play">High reward.</span></div>
+</div>
+</div>
+</div>
+<!-- ============ HAND PANEL ============ -->
+<div role="tabpanel" id="panel-hand" aria-labelledby="tab-hand" class="char-panel two" data-accent="magenta" hidden>
+<div class="char-art">
+<div class="frame"><img src="assets/img/characters/hand.png" width="1013" height="1200" alt="Hand, the Control racer — full-body art" loading="lazy"></div>
+<div class="alts">
+<div class="ph">Alt pose 1</div>
+<div class="ph">Alt pose 2</div>
+<div class="ph">Concept art</div>
+</div>
+</div>
+<div class="char-info">
+<div class="char-nav">
+<span class="count">Character 2 of 4</span>
+<div style="display:flex;gap:8px">
+<button type="button" class="round-btn" data-char-step="-1" aria-label="Previous character"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+<button type="button" class="round-btn" data-char-step="1" aria-label="Next character"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+</div>
+</div>
+<!-- ============ HAND ============ -->
+<h3 class="disp char-name">Hand</h3>
+<div class="pills"><span class="pill pill--role">Control</span><span class="pill pill--vehicle">[Vehicle class]</span></div>
+<p class="char-bio">A technical racer built for consistency, Hand excels in handling, durability, and race management. Rather than overpowering opponents, Hand turns their mistakes into opportunities.</p>
+<div class="ability">
+<span class="kicker">Signature ability</span>
+<div class="ability-top"><span class="ph">Icon</span><span class="disp">Redirect</span></div>
+<p>Times incoming hazards and items to send them back toward opponents.</p>
+</div>
+<div class="playstyle">
+<span class="kicker">Playstyle</span>
+<div class="pills"><span class="pill pill--play">Strategic.</span><span class="pill pill--play">Precise.</span><span class="pill pill--play">Patient.</span></div>
+</div>
+</div>
+</div>
+<!-- ============ POP PANEL ============ -->
+<div role="tabpanel" id="panel-pop" aria-labelledby="tab-pop" class="char-panel two" data-accent="yellow" hidden>
+<div class="char-art">
+<div class="frame"><img src="assets/img/characters/pop.png" width="784" height="1200" alt="Pop, the Disruption racer — full-body art" loading="lazy"></div>
+<div class="alts">
+<div class="ph">Alt pose 1</div>
+<div class="ph">Alt pose 2</div>
+<div class="ph">Concept art</div>
+</div>
+</div>
+<div class="char-info">
+<div class="char-nav">
+<span class="count">Character 3 of 4</span>
+<div style="display:flex;gap:8px">
+<button type="button" class="round-btn" data-char-step="-1" aria-label="Previous character"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+<button type="button" class="round-btn" data-char-step="1" aria-label="Next character"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+</div>
+</div>
+<!-- ============ POP ============ -->
+<h3 class="disp char-name">Pop</h3>
+<div class="pills"><span class="pill pill--role">Disruption</span><span class="pill pill--vehicle">[Vehicle class]</span></div>
+<p class="char-bio">The heaviest and most chaotic racer, Pop controls the battlefield by manipulating the environment rather than relying on outright speed.</p>
+<div class="ability">
+<span class="kicker">Signature ability</span>
+<div class="ability-top"><span class="ph">Icon</span><span class="disp">Detonate</span></div>
+<p>Triggers chain reactions from nearby environmental objects to reshape the race and disrupt opponents.</p>
+</div>
+<div class="playstyle">
+<span class="kicker">Playstyle</span>
+<div class="pills"><span class="pill pill--play">Chaotic.</span><span class="pill pill--play">Tactical.</span><span class="pill pill--play">Spectacular.</span></div>
+</div>
+</div>
+</div>
+<!-- ============ GHOST PANEL ============ -->
+<div role="tabpanel" id="panel-ghost" aria-labelledby="tab-ghost" class="char-panel two" data-accent="magenta" hidden>
+<div class="char-art">
+<div class="frame"><img src="assets/img/characters/ghost.png" width="593" height="1200" alt="Ghost, the Evasion racer — full-body art" loading="lazy"></div>
+<div class="alts">
+<div class="ph">Alt pose 1</div>
+<div class="ph">Alt pose 2</div>
+<div class="ph">Concept art</div>
+</div>
+</div>
+<div class="char-info">
+<div class="char-nav">
+<span class="count">Character 4 of 4</span>
+<div style="display:flex;gap:8px">
+<button type="button" class="round-btn" data-char-step="-1" aria-label="Previous character"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+<button type="button" class="round-btn" data-char-step="1" aria-label="Next character"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5F5F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+</div>
+</div>
+<!-- ============ GHOST ============ -->
+<h3 class="disp char-name">Ghost</h3>
+<div class="pills"><span class="pill pill--role">Evasion</span><span class="pill pill--vehicle">[Vehicle class]</span></div>
+<p class="char-bio">Built for creative racers, Ghost specializes in mobility, hidden racing lines, and avoiding danger. A narrow vehicle profile allows routes unavailable to other classes.</p>
+<div class="ability">
+<span class="kicker">Signature ability</span>
+<div class="ability-top"><span class="ph">Icon</span><span class="disp">Phase</span></div>
+<p>Briefly becomes intangible, passing through hazards, items, and rival racers when timed correctly.</p>
+</div>
+<div class="playstyle">
+<span class="kicker">Playstyle</span>
+<div class="pills"><span class="pill pill--play">Creative.</span>
+    <span class="pill pill--play">Adaptive.</span>
+    <span class="pill pill--play">Unpredictable.</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ TRAILER ============ -->
+<section id="trailer" class="section trailer" aria-label="Gameplay trailer">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:300px;left:-90px;top:-70px;transform:rotate(10deg)">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:240px;right:-70px;bottom:-60px;transform:rotate(200deg)">
+<img class="sp" src="assets/img/Paint Splatter/Yellow Splatter.png" alt="" aria-hidden="true" style="width:160px;right:14%;top:-50px;transform:rotate(80deg)">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker">Gameplay trailer</span>
+<h2 class="disp h2">Watch the Trailer</h2>
+</div>
+<div class="video-box" id="video-box">
+<div class="video-cover" id="video-cover">
+<button type="button" class="play-btn" id="play-btn" aria-label="Play trailer"><svg width="36" height="36" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="#0B0B0B"/></svg></button>
+<span>Trailer poster frame (16:9)</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ============ PLAY NOW / WISHLIST ============ -->
+<section id="play" class="section play" aria-label="Wishlist on Steam">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:280px;right:-80px;top:-50px;transform:rotate(300deg)">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:240px;left:-70px;bottom:-40px;transform:rotate(20deg)">
+<img class="sp" src="assets/img/Paint Splatter/Yellow Splatter.png" alt="" aria-hidden="true" style="width:160px;right:10%;bottom:-40px;transform:rotate(170deg)">
+<div class="wrap">
+<div class="section-head">
+<span class="kicker">Coming soon</span>
+<h2 class="disp h2" style="color:var(--yellow)">Coming to Steam</h2>
+<p class="lead">Wishlist RuCity on Steam and join the community</p>
+</div>
+<div class="two stores">
+<a href="#" class="store" data-link="steam"><span class="ph" style="border-color:var(--yellow)">Badge</span><span class="t"><small>Coming soon on</small><b>Steam</b></span></a>
+<a href="#" class="store" data-link="discord"><span class="ph" style="border-color:var(--magenta)">Badge</span><span class="t"><small>Join the community on</small><b>Discord</b></span></a>
+</div>
+<div class="engine"><span class="ph">UE5</span><span>Built with Unreal Engine 5</span></div>
+</div>
+</section>
+
+<!-- ============ MEDIA ============ -->
+<section id="media" class="section media" aria-label="Media and behind the scenes">
+<img class="sp" src="assets/img/Paint Splatter/Yellow Splatter.png" alt="" aria-hidden="true" style="width:260px;left:-90px;top:30%;transform:rotate(40deg)">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:240px;right:-80px;bottom:-20px;transform:rotate(220deg)">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:170px;right:36%;top:-50px;transform:rotate(330deg)">
+<div class="wrap">
+<div class="media-top">
+<div class="stack" style="gap:12px">
+<span class="kicker">Media</span>
+<h2 class="disp h2" style="color:var(--yellow)">Behind the Scenes</h2>
+</div>
+<a href="#media" class="btn btn--yellow-outline btn--sm" data-link="viewAllMedia">View all</a>
+</div>
+<div role="tablist" aria-label="Filter content" class="filters">
+<button type="button" role="tab" class="filter" data-kind="All" aria-selected="true">All</button>
+<button type="button" role="tab" class="filter" data-kind="Videos" aria-selected="false">Videos</button>
+<button type="button" role="tab" class="filter" data-kind="Photos" aria-selected="false">Photos</button>
+<button type="button" role="tab" class="filter" data-kind="Behind the scenes" aria-selected="false">Behind the scenes</button>
+<button type="button" role="tab" class="filter" data-kind="Development" aria-selected="false">Development</button>
+</div>
+<div class="three" id="media-grid">
+<a href="#media" class="card" data-kind="Videos"><span class="ph">Videos thumbnail</span><span class="tag tag--y">Videos</span><h3>[Video title]</h3><small>[Date · runtime]</small></a>
+<a href="#media" class="card" data-kind="Photos"><span class="ph">Photos thumbnail</span><span class="tag tag--y">Photos</span><h3>[Album title]</h3><small>[Date · number of photos]</small></a>
+<a href="#media" class="card" data-kind="Behind the scenes"><span class="ph">Behind the scenes thumbnail</span><span class="tag tag--y">Behind the scenes</span><h3>[Story title]</h3><small>[Date]</small></a>
+<a href="#media" class="card" data-kind="Development"><span class="ph">Development thumbnail</span><span class="tag tag--y">Development</span><h3>[Devlog title]</h3><small>[Devlog #] · [Date]</small></a>
+<a href="#media" class="card" data-kind="Videos"><span class="ph">Videos thumbnail</span><span class="tag tag--y">Videos</span><h3>[Video title]</h3><small>[Date · runtime]</small></a>
+<a href="#media" class="card" data-kind="Photos"><span class="ph">Photos thumbnail</span><span class="tag tag--y">Photos</span><h3>[Album title]</h3><small>[Date · number of photos]</small></a>
+<a href="#media" class="card" data-kind="Behind the scenes"><span class="ph">Behind the scenes thumbnail</span><span class="tag tag--y">Behind the scenes</span><h3>[Story title]</h3><small>[Date]</small></a>
+<a href="#media" class="card" data-kind="Development"><span class="ph">Development thumbnail</span><span class="tag tag--y">Development</span><h3>[Devlog title]</h3><small>[Devlog #] · [Date]</small></a>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+<img class="sp" src="assets/img/Paint Splatter/Magenta Splatter.png" alt="" aria-hidden="true" style="width:260px;right:-80px;bottom:-60px;transform:rotate(60deg)">
+<img class="sp" src="assets/img/Paint Splatter/Teal Splatter.png" alt="" aria-hidden="true" style="width:180px;left:40%;top:-70px;transform:rotate(150deg)">
+<div class="wrap">
+<div class="foot-top">
+<div class="foot-brand">
+<img src="assets/img/logo-white.png" width="1200" height="682" alt="RuCity by Arudem">
+<p>Games Designed to be Shared · A game by ARUDEM</p>
+<span class="follow">Follow RuCity</span>
+<ul class="socials">
+<li><a href="#" data-social="tiktok" aria-label="TikTok"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+    <path d="M448.5 209.9c-44 .1-87-13.6-122.8-39.2l0 178.7c0 33.1-10.1 65.4-29 92.6s-45.6 48-76.6 59.6-64.8 13.5-96.9 5.3-60.9-25.9-82.7-50.8-35.3-56-39-88.9 2.9-66.1 18.6-95.2 40-52.7 69.6-67.7 62.9-20.5 95.7-16l0 89.9c-15-4.7-31.1-4.6-46 .4s-27.9 14.6-37 27.3-14 28.1-13.9 43.9 5.2 31 14.5 43.7 22.4 22.1 37.4 26.9 31.1 4.8 46-.1 28-14.4 37.2-27.1 14.2-28.1 14.2-43.8l0-349.4 88 0c-.1 7.4 .6 14.9 1.9 22.2 3.1 16.3 9.4 31.9 18.7 45.7s21.3 25.6 35.2 34.6c19.9 13.1 43.2 20.1 67 20.1l0 87.4z"/></svg></a></li>
+    <li><a href="#" data-social="instagram" aria-label="Instagram"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+        <path d="M224.3 141a115 115 0 1 0 -.6 230 115 115 0 1 0 .6-230zm-.6 40.4a74.6 74.6 0 1 1 .6 149.2 74.6 74.6 0 1 1 -.6-149.2zm93.4-45.1a26.8 26.8 0 1 1 53.6 0 26.8 26.8 0 1 1 -53.6 0zm129.7 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM399 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a></li>
+        <li><a href="#" data-social="youtube" aria-label="YouTube"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false">
+    <path d="M549.7 124.1C543.5 100.4 524.9 81.8 501.4 75.5 458.9 64 288.1 64 288.1 64S117.3 64 74.7 75.5C51.2 81.8 32.7 100.4 26.4 124.1 15 167 15 256.4 15 256.4s0 89.4 11.4 132.3c6.3 23.6 24.8 41.5 48.3 47.8 42.6 11.5 213.4 11.5 213.4 11.5s170.8 0 213.4-11.5c23.5-6.3 42-24.2 48.3-47.8 11.4-42.9 11.4-132.3 11.4-132.3s0-89.4-11.4-132.3zM232.2 337.6l0-162.4 142.7 81.2-142.7 81.2z"/></svg></a></li>
+    <li><a href="#" data-social="x" aria-label="X"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+        <path d="M357.2 48L427.8 48 273.6 224.2 455 464 313 464 201.7 318.6 74.5 464 3.8 464 168.7 275.5-5.2 48 140.4 48 240.9 180.9 357.2 48zM332.4 421.8l39.1 0-252.4-333.8-42 0 255.3 333.8z"/></svg></a></li><li><a href="#" data-social="linkedin" aria-label="LinkedIn"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+            <path d="M100.3 448l-92.9 0 0-299.1 92.9 0 0 299.1zM53.8 108.1C24.1 108.1 0 83.5 0 53.8 0 39.5 5.7 25.9 15.8 15.8s23.8-15.8 38-15.8 27.9 5.7 38 15.8 15.8 23.8 15.8 38c0 29.7-24.1 54.3-53.8 54.3zM447.9 448l-92.7 0 0-145.6c0-34.7-.7-79.2-48.3-79.2-48.3 0-55.7 37.7-55.7 76.7l0 148.1-92.8 0 0-299.1 89.1 0 0 40.8 1.3 0c12.4-23.5 42.7-48.3 87.9-48.3 94 0 111.3 61.9 111.3 142.3l0 164.3-.1 0z"/></svg></a></li><li><a href="#" data-social="twitch" aria-label="Twitch"><svg viewBox="0 0 448 512" aria-hidden="true" focusable="false">
+                <path d="M359.4 103.5l-38.6 0 0 109.7 38.6 0 0-109.7zM253.2 103l-38.6 0 0 109.8 38.6 0 0-109.8zM89 0l-96.5 91.4 0 329.2 115.8 0 0 91.4 96.5-91.4 77.3 0 173.8-164.6 0-256-366.9 0zM417.3 237.8l-77.2 73.1-77.2 0-67.6 64 0-64-86.9 0 0-274.3 308.9 0 0 201.2z"/></svg></a></li><li><a href="#" data-social="discord" aria-label="Discord"><svg viewBox="0 0 576 512" aria-hidden="true" focusable="false">
+                    <path d="M492.5 69.8c-.2-.3-.4-.6-.8-.7-38.1-17.5-78.4-30-119.7-37.1-.4-.1-.8 0-1.1 .1s-.6 .4-.8 .8c-5.5 9.9-10.5 20.2-14.9 30.6-44.6-6.8-89.9-6.8-134.4 0-4.5-10.5-9.5-20.7-15.1-30.6-.2-.3-.5-.6-.8-.8s-.7-.2-1.1-.2c-41.3 7.1-81.6 19.6-119.7 37.1-.3 .1-.6 .4-.8 .7-76.2 113.8-97.1 224.9-86.9 334.5 0 .3 .1 .5 .2 .8s.3 .4 .5 .6c44.4 32.9 94 58 146.8 74.2 .4 .1 .8 .1 1.1 0s.7-.4 .9-.7c11.3-15.4 21.4-31.8 30-48.8 .1-.2 .2-.5 .2-.8s0-.5-.1-.8-.2-.5-.4-.6-.4-.3-.7-.4c-15.8-6.1-31.2-13.4-45.9-21.9-.3-.2-.5-.4-.7-.6s-.3-.6-.3-.9 0-.6 .2-.9 .3-.5 .6-.7c3.1-2.3 6.2-4.7 9.1-7.1 .3-.2 .6-.4 .9-.4s.7 0 1 .1c96.2 43.9 200.4 43.9 295.5 0 .3-.1 .7-.2 1-.2s.7 .2 .9 .4c2.9 2.4 6 4.9 9.1 7.2 .2 .2 .4 .4 .6 .7s.2 .6 .2 .9-.1 .6-.3 .9-.4 .5-.6 .6c-14.7 8.6-30 15.9-45.9 21.8-.2 .1-.5 .2-.7 .4s-.3 .4-.4 .7-.1 .5-.1 .8 .1 .5 .2 .8c8.8 17 18.8 33.3 30 48.8 .2 .3 .6 .6 .9 .7s.8 .1 1.1 0c52.9-16.2 102.6-41.3 147.1-74.2 .2-.2 .4-.4 .5-.6s.2-.5 .2-.8c12.3-126.8-20.5-236.9-86.9-334.5zm-302 267.7c-29 0-52.8-26.6-52.8-59.2s23.4-59.2 52.8-59.2c29.7 0 53.3 26.8 52.8 59.2 0 32.7-23.4 59.2-52.8 59.2zm195.4 0c-29 0-52.8-26.6-52.8-59.2s23.4-59.2 52.8-59.2c29.7 0 53.3 26.8 52.8 59.2 0 32.7-23.2 59.2-52.8 59.2z"/></svg></a></li>
+</ul>
+</div>
+<div class="foot-cols">
+<nav aria-label="Game"><b>Game</b><a href="#about">About</a><a href="#characters">Characters</a><a href="#trailer">Trailer</a><a href="#play">Wishlist</a></nav>
+<nav aria-label="Arudem"><b>Arudem</b><a href="#" data-link="aboutArudem">About Arudem</a><a href="#" data-link="pressKit">Press kit</a><a href="#" data-link="careers">Careers</a><a href="#" data-link="contact">Contact</a></nav>
+<nav aria-label="Support"><b>Support</b><a href="#" data-link="faq">FAQ</a><a href="#" data-link="reportBug">Report a bug</a><a href="#" data-link="privacy">Privacy</a><a href="#" data-link="terms">Terms</a></nav>
+</div>
+</div>
+<div class="foot-bottom">
+<span>© <span id="year">2026</span> Arudem. All rights reserved.</span>
+<a href="#top">Back to top ↑</a>
+</div>
+</div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
